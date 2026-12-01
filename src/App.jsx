@@ -82,7 +82,7 @@ function App() {
 
       <section id="about" className="section about container">
         <div className="row g-5 align-items-center">
-          <div className="col-lg-5"><div className="portrait"><InteractivePixelPortrait src={profilePortrait} alt="Pixelated headshot of Javeria wearing a black blazer" /><span className="stamp">CURIOUS BY NATURE<br />MAKING WITH PURPOSE</span></div></div>
+          <div className="col-lg-5 portrait-col"><div className="portrait"><InteractivePixelPortrait src={profilePortrait} alt="Pixelated headshot of Javeria wearing a black blazer" /><span className="stamp">CURIOUS BY NATURE<br />MAKING WITH PURPOSE</span></div></div>
           <div className="col-lg-7 about-copy">
             <span className="eyebrow">01 — ABOUT ME</span>
             <h2>Hi, I’m Javeria</h2>

@@ -27,3 +27,6 @@
 /* Canvas fills the existing section 01 portrait slot. */
 .interactive-pixel-portrait{display:block;width:100%;height:100%}
 .portrait .stamp{pointer-events:none}
+
+/* Phones only: hide the portrait and drop the spacing that separated it from the copy. */
+@media(max-width:575.98px){.about .portrait-col{display:none}.about .about-copy{padding-top:0!important}}
